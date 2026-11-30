@@ -8,7 +8,7 @@
   },
   "price_basis": "Latest completed common daily close; no forward-filled quotes",
   "updated_for_market_date": "2026-11-27",
-  "generated_at_utc": "2026-11-29T22:09:36.111527+00:00",
+  "generated_at_utc": "2026-11-30T13:35:47.989579+00:00",
   "pairs": {
     "btc_gold": {
       "label": "BTC / Gold",
@@ -34,14 +34,14 @@
   "current": {
     "pairs": {
       "btc_gold": {
-        "value": 16.319033,
-        "change_7d_pct": -2.43,
-        "change_30d_pct": -18.64
+        "value": 16.448612,
+        "change_7d_pct": -1.66,
+        "change_30d_pct": -18.0
       },
       "btc_silver": {
-        "value": 1369.877158,
-        "change_7d_pct": -4.4,
-        "change_30d_pct": -9.89
+        "value": 1386.855036,
+        "change_7d_pct": -3.21,
+        "change_30d_pct": -8.77
       },
       "btc_spx": {
         "value": 8.203693,
@@ -49,9 +49,9 @@
         "change_30d_pct": -21.83
       },
       "gold_spx": {
-        "value": 0.502707,
-        "change_7d_pct": -1.18,
-        "change_30d_pct": -3.92
+        "value": 0.498747,
+        "change_7d_pct": -1.96,
+        "change_30d_pct": -4.67
       }
     },
     "strongest_btc_30d": "btc_silver"
@@ -2607,10 +2607,10 @@
     },
     {
       "date": "2026-11-27",
-      "btc_gold": 16.319033,
-      "btc_silver": 1369.877158,
+      "btc_gold": 16.448612,
+      "btc_silver": 1386.855036,
       "btc_spx": 8.203693,
-      "gold_spx": 0.502707
+      "gold_spx": 0.498747
     }
   ],
   "disclaimer": "Relative price ratios, not exchange rates or investment recommendations."
