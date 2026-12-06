@@ -3,6 +3,7 @@
 BTC2G is a free, multilingual research dashboard for comparing Bitcoin with gold using published daily reference data.
 
 - Live site: [btc2g.com](https://btc2g.com/?utm_source=directory)
+- BTC/gold ratio: [what it measures and how to read it](https://btc2g.com/bitcoin-gold-ratio.html?utm_source=directory)
 - Purchasing-power comparison: [open the chart](https://btc2g.com/?utm_source=directory&chart=purchasingPower#forecast)
 - What-if simulator: [scenario.html](https://btc2g.com/scenario.html?utm_source=directory)
 - Free account: [create an email-verified account](https://btc2g-accounts.btc2g.workers.dev/) to submit ideas privately
