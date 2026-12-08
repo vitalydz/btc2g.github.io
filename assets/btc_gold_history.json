@@ -10,15 +10,8 @@
     "gold_usd": "USD per troy ounce",
     "model_score": "0-100 model score"
   },
-  "updated_for_market_date": "2026-12-04",
+  "updated_for_market_date": "2026-12-07",
   "series": [
-    {
-      "date": "2024-01-11",
-      "ratio": 22.9638,
-      "btc_usd": 46368.59,
-      "gold_usd": 2019.2,
-      "model_score": 90
-    },
     {
       "date": "2024-01-12",
       "ratio": 20.8877,
@@ -5121,6 +5114,13 @@
       "btc_usd": 45358.29,
       "gold_usd": 3783.3,
       "model_score": 76
+    },
+    {
+      "date": "2026-12-07",
+      "ratio": 12.5247,
+      "btc_usd": 47403.43,
+      "gold_usd": 3784.8,
+      "model_score": 74
     }
   ]
 }
