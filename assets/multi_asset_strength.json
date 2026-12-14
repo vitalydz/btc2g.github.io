@@ -8,7 +8,7 @@
   },
   "price_basis": "Latest completed common daily close; no forward-filled quotes",
   "updated_for_market_date": "2026-12-11",
-  "generated_at_utc": "2026-12-14T00:52:57.220192+00:00",
+  "generated_at_utc": "2026-12-14T19:08:53.018269+00:00",
   "pairs": {
     "btc_gold": {
       "label": "BTC / Gold",
