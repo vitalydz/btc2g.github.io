@@ -7,8 +7,8 @@
     "SPX": "^GSPC"
   },
   "price_basis": "Latest completed common daily close; no forward-filled quotes",
-  "updated_for_market_date": "2026-12-11",
-  "generated_at_utc": "2026-12-14T19:08:53.018269+00:00",
+  "updated_for_market_date": "2026-12-14",
+  "generated_at_utc": "2026-12-15T15:25:16.927963+00:00",
   "pairs": {
     "btc_gold": {
       "label": "BTC / Gold",
@@ -34,36 +34,29 @@
   "current": {
     "pairs": {
       "btc_gold": {
-        "value": 12.535846,
-        "change_7d_pct": 4.56,
-        "change_30d_pct": -32.2
+        "value": 12.385256,
+        "change_7d_pct": -1.11,
+        "change_30d_pct": -29.47
       },
       "btc_silver": {
-        "value": 1084.044293,
-        "change_7d_pct": 9.18,
-        "change_30d_pct": -23.96
+        "value": 1095.054904,
+        "change_7d_pct": 3.11,
+        "change_30d_pct": -21.33
       },
       "btc_spx": {
-        "value": 6.641568,
-        "change_7d_pct": 6.85,
-        "change_30d_pct": -31.58
+        "value": 6.542504,
+        "change_7d_pct": -0.32,
+        "change_30d_pct": -27.51
       },
       "gold_spx": {
-        "value": 0.529806,
-        "change_7d_pct": 2.19,
-        "change_30d_pct": 0.91
+        "value": 0.528249,
+        "change_7d_pct": 0.81,
+        "change_30d_pct": 2.78
       }
     },
     "strongest_btc_30d": "btc_silver"
   },
   "series": [
-    {
-      "date": "2025-07-02",
-      "btc_gold": 32.401501,
-      "btc_silver": 2988.506128,
-      "btc_spx": 17.480646,
-      "gold_spx": 0.539501
-    },
     {
       "date": "2025-07-03",
       "btc_gold": 32.800257,
@@ -2611,6 +2604,13 @@
       "btc_silver": 1084.044293,
       "btc_spx": 6.641568,
       "gold_spx": 0.529806
+    },
+    {
+      "date": "2026-12-14",
+      "btc_gold": 12.385256,
+      "btc_silver": 1095.054904,
+      "btc_spx": 6.542504,
+      "gold_spx": 0.528249
     }
   ],
   "disclaimer": "Relative price ratios, not exchange rates or investment recommendations."
