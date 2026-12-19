@@ -1,11 +1,11 @@
 {
   "signal": "BUY",
-  "confidence": 0.75,
-  "ratio": 11.989,
-  "ratio_7d_ago": 12.514,
-  "ratio_change_7d_pct": -4.2,
-  "btc_price_usd": 44772.54,
-  "gold_price_usd": 3734.6,
-  "last_updated": "2026-12-17",
+  "confidence": 0.74,
+  "ratio": 12.426,
+  "ratio_7d_ago": 12.536,
+  "ratio_change_7d_pct": -0.87,
+  "btc_price_usd": 45702.83,
+  "gold_price_usd": 3677.9,
+  "last_updated": "2026-12-18",
   "note": "BTC appears undervalued compared to gold based on the model"
 }
