@@ -7,15 +7,15 @@
     "digest_rule":"Do not enable or production-test the mailing on real addresses before the confirmed production account total reaches 100. Request final owner confirmation immediately before that production check."
   },
   "latest_metrics":{
-    "day":"2026-12-13",
+    "day":"2026-12-20",
     "time_zone":"Asia/Jerusalem",
-    "measured_at":"2026-12-13T11:45:35.997Z",
+    "measured_at":"2026-12-20T09:41:24.122Z",
     "source":"https://btc2g-accounts.btc2g.workers.dev/api/stats (Cloudflare D1)",
     "confirmed_accounts_total":1,
     "confirmed_accounts_today":0,
     "remaining_to_100":99,
-    "estimated_visitors_today_not_counted_as_users":10,
-    "page_views_today_not_counted_as_users":11,
+    "estimated_visitors_today_not_counted_as_users":1,
+    "page_views_today_not_counted_as_users":1,
     "confirmed_newsletter_subscribers_not_counted_as_accounts":2
   },
   "published":[{

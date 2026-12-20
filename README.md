@@ -10,6 +10,8 @@ BTC2G is a free, multilingual research dashboard for comparing Bitcoin with gold
 
 You can explore the public charts, calculator, and simulator without signing in. [Create a free email-verified account](https://btc2g-accounts.btc2g.workers.dev/) to submit ideas privately and follow their review status.
 
+Newsletter signup uses a separate email confirmation. The Premium early-access form records your interest in Premium.
+
 The public interface supports 19 languages, including RTL layouts. It provides the historical BTC/gold ratio, a purchasing-power index, a reference calculator, arithmetic scenarios, and disclosed market dates. Purchasing-power lines are indexed to 100 on the first published date and compare changes in USD value; they are not adjusted for consumer-price inflation.
 
 BTC2G is educational software, not financial advice, a trading venue, or a promise of returns. Market data can be delayed or corrected. External providers have their own terms and availability; BTC2G does not custody assets or process payments.
@@ -23,7 +25,7 @@ node --test $testFiles
 npm run test:languages
 ```
 
-The static site is published through GitHub Pages. Account and audience services are separate Cloudflare-backed applications; do not copy production credentials into local development or frontend files.
+The static site runs on GitHub Pages. The account service runs on Cloudflare Workers with D1, and the newsletter service runs on Vercel with PostgreSQL. Keep production credentials out of local development and frontend files.
 
 ## Historical implementation notes
 
