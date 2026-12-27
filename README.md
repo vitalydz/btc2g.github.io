@@ -7,6 +7,7 @@ BTC2G is a free, multilingual research dashboard for comparing Bitcoin with gold
 - Purchasing-power comparison: [open the chart](https://btc2g.com/?utm_source=directory&chart=purchasingPower#forecast)
 - What-if simulator: [scenario.html](https://btc2g.com/scenario.html?utm_source=directory)
 - Methodology and limitations: [about.html](https://btc2g.com/about.html?utm_source=directory)
+- Help with BTC2G: [support and contact information](https://btc2g.com/support.html?utm_source=directory)
 
 You can explore the public charts, calculator, and simulator without signing in. [Create a free email-verified account](https://btc2g-accounts.btc2g.workers.dev/) to submit ideas privately and follow their review status.
 
