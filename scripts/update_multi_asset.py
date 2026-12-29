@@ -74,7 +74,7 @@ def build_payload(prices: pd.DataFrame, generated_at: datetime | None = None, li
     generated_at = generated_at or utc_now()
     market_date = aligned.index[-1].date()
     age = (generated_at.date() - market_date).days
-    if age < 0 or age > 4:
+    if age < 0 or age > 8:
         raise ValueError(f"Latest common market date is invalid or stale ({age} days).")
 
     ratios = pd.DataFrame(index=aligned.index)

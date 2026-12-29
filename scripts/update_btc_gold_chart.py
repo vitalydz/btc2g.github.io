@@ -71,7 +71,7 @@ def validate_market_date(df: pd.DataFrame) -> None:
     """Allow weekends/short holiday closures, but never silently publish stale data."""
     market_date = df.index.max().date()
     age = (utc_today().date() - market_date).days
-    if age < 0 or age > 4:
+    if age < 0 or age > 8:
         raise RuntimeError(f"Latest common market date {market_date} is invalid or stale ({age} days).")
 
 

@@ -1,6 +1,6 @@
 import importlib.util
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
@@ -32,6 +32,18 @@ class MultiAssetPayloadTests(unittest.TestCase):
         latest = payload["series"][-1]
         self.assertAlmostEqual(latest["btc_gold"], latest["btc_spx"] / latest["gold_spx"], places=4)
         self.assertIn(payload["current"]["strongest_btc_30d"], {"btc_gold", "btc_silver", "btc_spx"})
+
+    def test_payload_enforces_eight_day_market_age_limit(self):
+        market_date = datetime(2026, 9, 9, tzinfo=timezone.utc)
+        for age in (-1, 5, 8, 9):
+            with self.subTest(age=age):
+                generated_at = market_date + timedelta(days=age)
+                if 0 <= age <= 8:
+                    payload = MODULE.build_payload(self.prices, generated_at=generated_at)
+                    self.assertEqual(payload["updated_for_market_date"], "2026-09-09")
+                else:
+                    with self.assertRaisesRegex(ValueError, "invalid or stale"):
+                        MODULE.build_payload(self.prices, generated_at=generated_at)
 
     def test_payload_rejects_missing_and_nonpositive_sources(self):
         with self.assertRaises(ValueError):

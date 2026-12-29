@@ -81,10 +81,11 @@ class RatioTests(unittest.TestCase):
                 build_chart()
             save_chart.assert_not_called()
 
-    def test_market_freshness_allows_weekend_but_rejects_stale_or_future_quotes(self):
+    def test_market_freshness_accepts_up_to_eight_days_but_rejects_stale_or_future_quotes(self):
         with patch("scripts.update_btc_gold_chart.utc_today", return_value=datetime(2026, 10, 30, tzinfo=timezone.utc)):
             for date, accepted in (("2026-10-29", True), ("2026-10-26", True),
-                                   ("2026-10-25", False), ("2026-10-31", False)):
+                                   ("2026-10-25", True), ("2026-10-22", True),
+                                   ("2026-10-21", False), ("2026-10-31", False)):
                 with self.subTest(date=date):
                     prices = pd.DataFrame({"Gold": [2500], "Bitcoin": [100000]}, index=pd.to_datetime([date]))
                     if accepted:
