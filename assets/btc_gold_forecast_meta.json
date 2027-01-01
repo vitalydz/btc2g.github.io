@@ -1,7 +1,7 @@
 {
-  "last_updated_utc": "2026-12-31T21:23:30.342921+00:00",
+  "last_updated_utc": "2027-01-01T11:00:06.126048+00:00",
   "status": "ok",
-  "market_date": "2026-12-30",
+  "market_date": "2026-12-31",
   "price_basis": "Latest completed daily close shared by BTC and gold; no forward-filled quotes",
   "source": "yfinance",
   "tickers": {
